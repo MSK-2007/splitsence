@@ -9,6 +9,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "SplitSense - Smart Bill Splitting",
   description: "Fair bill splitting with intelligent algorithms and detailed expense tracking",
+    generator: 'v0.app'
 }
 
 export default function RootLayout({
